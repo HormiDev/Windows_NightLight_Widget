@@ -1,0 +1,14 @@
+# Herramientas locales y salidas de compilación
+/target/
+/.devtools/
+/dist/
+
+# Configuración local de Windows, Visual Studio y entorno
+/.vs/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini
+.env
+.env.*
+!.env.example
